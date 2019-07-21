@@ -3,7 +3,7 @@
 > 使用方法
 
  - 设置参数`nacos.config.bootstrap.enable=true`，开启配置预加载功能
- - 参考一下配置参数进行设置
+ - 参考以下配置参数进行设置
 
 ```properties
 nacos.config.bootstrap.enable=true
@@ -33,3 +33,7 @@ nacos.config.ext-config[0].config-retry-time=2333
 nacos.config.ext-config[0].config-long-poll-timeout=46000
 nacos.config.ext-config[0].enable-remote-sync-config=true
 ```
+
+> 示例代码
+
+[nacos-config-example](https://github.com/nacos-group/nacos-spring-boot-project/tree/master/nacos-spring-boot-samples/nacos-config-sample)
