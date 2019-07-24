@@ -1,5 +1,7 @@
 #### 支持@ConditionalOnProperty的spring条件注解功能
 
+如果想使用`spring-boot`的条件注解`@ConditionXXX`功能、`@value`注解；或者存在说`dubbo的配置`放到`nacos`上，结果dubbo启动完成了配置还没有拉下来等等，这些都在`nacos-spring-boot-project`的`0.2.2`以及`0.1.2`版本解决啦！具体的使用方法如下
+
 > 使用方法
 
  - 设置参数`nacos.config.bootstrap.enable=true`，开启配置预加载功能
