@@ -45,3 +45,45 @@ nacos.config.ext-config[0].enable-remote-sync-config=true
 > 示例代码
 
 [nacos-config-example](https://github.com/nacos-group/nacos-spring-boot-project/tree/master/nacos-spring-boot-samples/nacos-config-sample)
+
+> 参考配置
+
+- 配置一
+  - data-id=people
+  - group-id=DEFAULT_GROUP
+  - context(properties): 
+  ```properties    
+  people.enable=true
+  ```
+
+- 配置二
+  - data-id=apple
+  - group-id=DEFAULT_GROUP
+  - context(yaml):
+  ```yaml
+  list:
+      - 1
+      - 2
+      - 3
+      - 4
+  listMap:
+      key-1:
+          - 1
+          - 2
+          - 3
+          - 4
+      key-2:
+          - aa
+          - dd
+          - ee
+          - rr
+  ```
+
+- 配置三
+  - data-id=test
+  - group-id=DEFAULT_GROUP
+  - context(properties):
+  ```properties
+  dept: Aliware
+  group: Alibaba
+  ```
