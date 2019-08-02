@@ -26,6 +26,8 @@ nacos.config.group=DEFAULT_GROUP
 nacos.config.type=properties
 # 主配置 最大重试次数
 nacos.config.max-retry=10
+# 主配置 开启自动刷新
+nacos.config.auto-refresh=true
 # 主配置 重试时间
 nacos.config.config-retry-time=2333
 # 主配置 配置监听长轮询超时时间
@@ -37,6 +39,7 @@ nacos.config.ext-config[0].data-id=test
 nacos.config.ext-config[0].group=DEFAULT_GROUP
 nacos.config.ext-config[0].max-retry=10
 nacos.config.ext-config[0].type=yaml
+nacos.config.ext-config[0].auto-refresh=true
 nacos.config.ext-config[0].config-retry-time=2333
 nacos.config.ext-config[0].config-long-poll-timeout=46000
 nacos.config.ext-config[0].enable-remote-sync-config=true
