@@ -1,12 +1,5 @@
 # Nacos Config Spring Boot
 
-#### 支持阿里云`ramRoleName`参数
-
-```properties
-nacos.config.ram-role-name=
-nacos.config.ext-config[0].ram-role-name=
-```
-
 #### 支持日志级别的加载时机
 
 ```properties
