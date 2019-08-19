@@ -17,7 +17,7 @@ nacos.config.bootstrap.log.enable=true
 #### 支持服务自动注册
 
 ```properties
-# 是否允许服务自动注册
+# 是否允许服务自动注册（默认为关闭自动注册）
 nacos.discovery.auto-register=true
 # 服务对外暴露 ip
 nacos.discovery.register.ip=1.1.1.1
