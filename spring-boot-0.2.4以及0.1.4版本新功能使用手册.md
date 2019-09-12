@@ -8,6 +8,13 @@
 nacos.config.data-ids=people,test
 ```
 
+#### 支持`data-id`、`group`使用`${}`进行设置
+
+```properties
+my.data-id=test
+nacos.config.data-id=${my.data-id}
+```
+
 # Nacos Discovery Spring Boot
 
 #### 支持服务实例自动注销
