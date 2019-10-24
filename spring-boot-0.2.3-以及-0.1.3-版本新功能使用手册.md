@@ -6,6 +6,8 @@
 nacos.config.bootstrap.log.enable=true
 ```
 
+如果需要集成*dubbo*，请使用此配置加载时机
+
 #### 支持`spring`的各种配置信息中读取`nacos`配置
 
 源码
