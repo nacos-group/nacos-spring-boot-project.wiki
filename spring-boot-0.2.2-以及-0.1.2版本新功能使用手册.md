@@ -12,6 +12,7 @@ Nacos Spring Boot 底层是 Nacos Spring， 支持 yaml 等格式请参看[ Naco
 
  - 设置参数`nacos.config.bootstrap.enable=true`，开启配置预加载功能
  - 参考以下配置参数进行设置
+- ext-config[index] 的优先级，index越小，优先级越高，从0开始
 
 ```properties
 nacos.config.bootstrap.enable=true
